@@ -1,0 +1,121 @@
+/* Paleta de Cores Atualizada */
+:root {
+    --fire-red: #D23D2D;     /* Cor principal de destaque */
+    --vanilla-cream: #F8EECB; /* Cor de fundo suave */
+    --saffron: #F5C065;      /* Cor secundária / Botões */
+    --retro-green: #31603D;   /* Títulos de seção */
+    --russet: #6E433D;        /* Detalhes e textos escuros */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--vanilla-cream); 
+    margin: 0;
+    color: var(--russet);
+}
+
+header {
+    background-color: var(--fire-red); 
+    color: var(--vanilla-cream);
+    padding: 30px 0;
+    text-align: center;
+    border-bottom: 8px solid var(--saffron); 
+}
+
+.header-content h1 {
+    margin: 10px 0 0 0;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    text-shadow: 2px 2px var(--russet);
+}
+
+.logo {
+    width: 180px;
+    border-radius: 50%;
+    background-color: var(--vanilla-cream);
+    padding: 5px;
+    border: 4px solid var(--retro-green);
+    display: block;
+    margin: 0 auto; 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.secao {
+    margin-bottom: 50px;
+}
+
+.titulo-categoria {
+    background-color: var(--retro-green);
+    color: var(--vanilla-cream);
+    display: inline-block;
+    padding: 5px 25px;
+    border-radius: 0 20px 20px 0;
+    font-size: 1.8rem;
+    margin-left: -20px;
+}
+
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card-produto {
+    background: white;
+    border: 2px solid var(--saffron);
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 5px 5px 0px var(--saffron);
+    transition: all 0.2s ease;
+}
+
+.card-produto:hover {
+    transform: scale(1.02);
+    box-shadow: 8px 8px 0px var(--fire-red);
+}
+
+.card-produto img {
+    
+    max-width: 100%; 
+    height: auto;   
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.card-produto h3 {
+    color: var(--fire-red);
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+
+.preco {
+    color: var(--retro-green);
+    font-weight: bold;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.btn-comprar {
+    background-color: var(--fire-red);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    width: 100%;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: var(--retro-green);
+}
